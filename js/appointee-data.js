@@ -7164,6 +7164,117 @@ birthday: "10-14",
     linkedin: "Richmond Botchway",
     tiktok: "#"
 },
+    {
+    id: "app139",
+    name: "TAKYI BENEDICT OBENG",
+    position: "Municipal Chief Executive (MCE)",
+    constituency: "Wenchi",
+    region: "Bono",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Wenchi Municipal Assembly",
+    appointmentDate: "5 November 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "HND Automotive Engineering, Kumasi Technical University (KsTU) — In Progress. Automotive Engineering, Sunyani Methodist Technical Institute — Completed 2025. Basic Education, Libarty Educational Complex — BECE, 2022.",
+
+    profession: "Student, Aspiring Automotive Engineer and Youth Leader",
+
+    experience: "Student leadership, media and public relations, communication, discipline administration, student representation and youth development.",
+
+    biography: "Takyi Benedict Obeng is a young Ghanaian leader from Wenchi Municipality in the Bono Region. He is passionate about youth empowerment, leadership, engineering and national development. He currently serves as Municipal Chief Executive for Wenchi under Youth Parliament Ghana, following his appointment on 5 November 2026. He is pursuing an HND in Automotive Engineering at Kumasi Technical University (KsTU). He also serves as Chairperson of the AAESA Media Team and Public Relations Officer of the Automotive and Agricultural Mechanization Students Association (AAESA), where he contributes to communication, publicity and media production. Previously, he served as Cadet Master Sergeant of the Army Cadet Corps, Discipline Prefect and Course Representative at Sunyani Methodist Technical Institute. His early leadership experience began at Libarty Educational Complex, where he served as School Prefect. He remains committed to student welfare, youth mentorship, community outreach and departmental development, while representing the interests of young people in Wenchi.",
+
+    vision: "To promote youth empowerment, responsible leadership, technical education and inclusive community development in Wenchi Municipality.",
+
+    plans: "To encourage technical and vocational education, promote youth mentorship, strengthen student and community engagement, support youth development initiatives and encourage active participation in local governance.",
+
+    contribution: "Contributes to student communication, publicity and media production through AAESA, while supporting student welfare, youth mentorship and community outreach activities.",
+
+    currentActivities: "Serving as Municipal Chief Executive for Wenchi under Youth Parliament Ghana, Chairperson of the AAESA Media Team and Public Relations Officer of AAESA at Kumasi Technical University.",
+
+    leadershipExperience: "Chairperson, AAESA Media Team, KsTU; Public Relations Officer, Automotive and Agricultural Mechanization Students Association (AAESA), KsTU; Cadet Master Sergeant, Army Cadet Corps, Sunyani Methodist Technical Institute; Discipline Prefect, Sunyani Methodist Technical Institute; Course Representative, Automotive Engineering Class; and School Prefect, Libarty Educational Complex.",
+
+    professionalExperience: "Academic training in Automotive Engineering, with experience in student leadership, media coordination, publicity, communication and organisational activities.",
+
+    focusAreas: [
+        "Youth Empowerment",
+        "Technical and Vocational Education",
+        "Automotive Engineering",
+        "Student Welfare",
+        "Media and Communication",
+        "Youth Mentorship",
+        "Community Development"
+    ],
+
+    slogan: "Leadership, Service and Youth Development",
+
+    image: "images/akyi.jpeg",
+    email: "benedicttakyi522@gmail.com",
+    phone: "0599134119",
+    website: "#",
+    facebook: "#",
+    twitter: "#",
+    instagram: "@kstuaaesapro",
+    linkedin: "#",
+    tiktok: "#"
+},
+{
+    id: "app140",
+    name: "STEPHEN KWAME ADJEI",
+    position: "District Chief Executive (DCE)",
+    constituency: "Jaman North",
+    region: "Bono",
+    parliament: "Youth Parliament Ghana",
+    status: "active",
+    ministry: "Jaman North District Assembly",
+    appointmentDate: "14 October 2026",
+    isMP: false,
+    mpId: null,
+
+    education: "BSc Agriculture, Kwame Nkrumah University of Science and Technology (KNUST) — In Progress, expected completion 2029. Diamono Senior High School.",
+
+    profession: "Student, Farmer and Content Creator",
+
+    experience: "Agricultural entrepreneurship, content creation, student leadership, public relations and sales representation.",
+
+    biography: "Stephen Kwame Adjei is a native of Duadaso in the Jaman North District of the Bono Region. He is a young leader, agricultural enthusiast, student entrepreneur and content creator passionate about improving agricultural productivity and supporting local farmers. He is currently pursuing a BSc in Agriculture at Kwame Nkrumah University of Science and Technology (KNUST), with an expected completion year of 2029. He previously attended Diamono Senior High School, where he served as the leader of the school's team during its 2023 National Science and Maths Quiz appearance. He advocates for educating local farmers on sustainable farming methods to improve cashew yields. He is also a part-time farmer and serves as Manager of ALLOFYOU GHTV. His leadership and professional experience include serving as Public Relations Officer of IAAS at KNUST and as a DSR at mKOPA Ghana. He currently serves as District Chief Executive for Jaman North under Youth Parliament Ghana, with a commitment to agricultural development, youth empowerment and community transformation.",
+
+    vision: "To promote sustainable agriculture, empower local farmers and encourage youth participation in community development and local governance.",
+
+    plans: "To promote farmer education on sustainable agricultural practices, encourage improved cashew production, support agricultural entrepreneurship and create opportunities for young people interested in farming and agribusiness.",
+
+    contribution: "Advocates for educating local farmers on sustainable farming methods to improve cashew yields and promotes agricultural awareness through content creation.",
+
+    currentActivities: "Pursuing BSc Agriculture at KNUST, managing ALLOFYOU GHTV, farming part-time and serving as DCE for Jaman North under Youth Parliament Ghana.",
+
+    leadershipExperience: "Public Relations Officer, IAAS, KNUST; leader of Diamono Senior High School's 2023 NSMQ team; and Manager, ALLOFYOU GHTV.",
+
+    professionalExperience: "Manager, ALLOFYOU GHTV; DSR, mKOPA Ghana; part-time farmer; and agricultural content creator.",
+
+    focusAreas: [
+        "Agricultural Development",
+        "Sustainable Farming",
+        "Cashew Production",
+        "Youth Empowerment",
+        "Agricultural Entrepreneurship",
+        "Farmer Education",
+        "Community Development"
+    ],
+
+    slogan: "Empowering Farmers, Advancing Agriculture",
+
+    image: "images/stephen-kwame-adjei.jpeg",
+    email: "adjeikwame4080@gmail.com",
+    phone: "0546492973",
+    website: "#",
+    facebook: "Allof youghtv",
+    twitter: "Allofyou",
+    instagram: "#",
+    linkedin: "Stephen Kwame Adjei",
+    tiktok: "#"
+},
+
 
 
 
